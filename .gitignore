@@ -1,0 +1,12 @@
+build/_runtime/
+build/_package/
+build/package-install/
+build/package-uninstall/
+build/package-diag/
+dist/
+tests/_build/
+*.log
+*.tmp
+*.exe
+Thumbs.db
+.DS_Store

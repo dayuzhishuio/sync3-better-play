@@ -1,0 +1,11 @@
+{
+    g_PasLogParams;
+    g_PasVersion;
+    _Z14PasOnDebugDumpPv;
+    _Z9PasOnStopPv;
+    _Z10PasOnStartPv;
+    _Z12PasOnDestroyPv;
+    _Z23PasSSFrameworkInterfacePv;
+    _Z21PasCreateStateMachinePv;
+    _Z19PasOnInitializationPv;
+};
