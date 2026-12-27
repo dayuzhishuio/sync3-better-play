@@ -1,4 +1,4 @@
-# FordBetterPlay Apple/Google
+# FordBetterPlay Apple/Google maps
 
 Standalone Ford SYNC 3 CarPlay navigation bridge for Apple Maps and Google
 Maps.
