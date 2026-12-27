@@ -1,12 +1,12 @@
-# FordBetterPlay Apple/Google maps
+# FordBetterPlay Apple/Google
 
-Standalone Ford SYNC 3 CarPlay navigation bridge for Apple Maps and Google
-Maps.
+Standalone Ford SYNC 3 CarPlay navigation bridge that displays turn-by-turn
+guidance from Apple Maps and Google Maps on the instrument cluster.
 
 ## Supported maps
 
-- Apple Maps
-- Google Maps
+- Apple Maps - vehicle-verified
+- Google Maps - included, not yet vehicle-verified
 
 The Amap/Baidu Generic routing path is not included.
 
@@ -31,11 +31,21 @@ used by SYNC 3.4:
 0x500F remaining time + distance
 ```
 
-## Status
+## Vehicle verification
 
-Release candidate. The dedicated Apple/Google build has passed offline
-protocol, output, cache and installer tests. Vehicle validation should be
-completed before publishing a stable release.
+Apple Maps turn-by-turn guidance has been vehicle-verified on:
+
+- Ford Edge
+- Ford Mondeo
+- Ford Focus
+
+Verified with Ford SYNC 3.4 and wired CarPlay. Google Maps is included but
+has not been vehicle-verified yet. Offline protocol, output, cache and
+installer tests have passed.
+
+Compatibility can still vary by APIM firmware, vehicle region and cluster
+type. If guidance does not appear on your vehicle, run the read-only
+diagnostic package and attach the generated directory to your issue report.
 
 ## Requirements
 
@@ -92,17 +102,10 @@ When filing an issue, include:
 data, and SYNC configuration. Review or redact sensitive details before
 sharing it publicly.
 
-
 ## Uninstall
 
 Use the corresponding uninstall ZIP, remove the USB stick after completion,
 and reboot SYNC 3.
-
-## Diagnostics
-
-The diagnostic package is read-only. Insert it while navigation is active,
-wait for the completion popup, then remove the USB stick and share the
-generated directory.
 
 ## Build
 
