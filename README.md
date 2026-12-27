@@ -62,6 +62,37 @@ finishes and allow SYNC 3 to reboot.
 This package uses the same installation location as FordBetterPlay. Only one
 version can run at a time.
 
+## Reporting issues
+
+If navigation guidance does not appear on the instrument cluster, or behaves
+incorrectly, collect a diagnostic bundle before reporting the problem:
+
+1. Extract `FordBetterPlay-AppleGoogle-Diag-1.0.0-20261214A.zip` to the root of
+   an empty USB stick, so that `DONTINDX.MSA` and `SyncMyMod/` sit directly at
+   the root.
+2. Connect wired CarPlay and start navigation in Apple Maps or Google Maps.
+3. Wait for the first maneuver, then insert the diagnostic USB stick.
+4. Keep navigation running until the completion popup appears.
+5. Remove the USB stick and attach the generated diagnostic directory to your
+   issue report.
+
+The diagnostic package is **read-only**: it does not install, patch, restart,
+stop, or send cluster frames. It collects `REPORT.txt`, `trace-before.log`,
+`trace.log`, `apple-delta.log`, `navd.out`, version and profile metadata,
+iAP2 configs, `startup_gf.sh`, and PPS guidance / maneuver samples.
+
+When filing an issue, include:
+
+- Vehicle model, model year, and SYNC 3.4 build
+- FMods Tools version
+- Steps to reproduce, expected behavior, and actual behavior
+- The generated diagnostic directory
+
+**Privacy note:**&#8203; the diagnostic output may contain road names, destination
+data, and SYNC configuration. Review or redact sensitive details before
+sharing it publicly.
+
+
 ## Uninstall
 
 Use the corresponding uninstall ZIP, remove the USB stick after completion,
