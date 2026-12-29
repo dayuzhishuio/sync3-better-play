@@ -38,6 +38,7 @@ Apple Maps turn-by-turn guidance has been vehicle-verified on:
 - Ford Edge
 - Ford Mondeo
 - Ford Focus
+- Ford Explorers
 
 Verified with Ford SYNC 3.4 and wired CarPlay. Google Maps is included but
 has not been vehicle-verified yet. Offline protocol, output, cache and
